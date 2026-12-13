@@ -1,0 +1,31 @@
+{
+ "exp": "pilot",
+ "step": 120,
+ "score": {
+  "criterion": 17.5222001,
+  "cer": {
+   "close": 12.327134,
+   "far": 50.178827,
+   "fleurs": 4.409559
+  },
+  "counts": {
+   "close": [
+    1034,
+    8388,
+    240
+   ],
+   "far": [
+    2806,
+    5592,
+    160
+   ],
+   "fleurs": [
+    441,
+    10001,
+    80
+   ]
+  }
+ },
+ "adapter": "experiments/pilot/head-120.safetensors",
+ "sha256": "08919aa9064ba8c5b5cd9f50ecfa27ecbeae17bb249911dbf4ceaced50170947"
+}

@@ -1,0 +1,31 @@
+{
+ "exp": "slow",
+ "step": 600,
+ "score": {
+  "criterion": 17.086978300000002,
+  "cer": {
+   "close": 12.160229,
+   "far": 48.015021,
+   "fleurs": 4.679532
+  },
+  "counts": {
+   "close": [
+    1020,
+    8388,
+    240
+   ],
+   "far": [
+    2685,
+    5592,
+    160
+   ],
+   "fleurs": [
+    468,
+    10001,
+    80
+   ]
+  }
+ },
+ "adapter": "experiments/slow/head-600.safetensors",
+ "sha256": "c911e83b3f900e9e1ee1e438c741a2d7e9f900ac04c69d5248ae5576a3027eec"
+}

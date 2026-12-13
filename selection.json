@@ -1,0 +1,32 @@
+{
+  "exp": "compact",
+  "sha256": "0d294084bf9ed614d2927976061c92adb4d367d73c155aad21f34dfa69ecf63f",
+  "adapter": "experiments/compact/head-1200.safetensors",
+  "step": 1200,
+  "strength": 1.0,
+  "score": {
+    "criterion": 17.7198024,
+    "cer": {
+      "close": 12.63017,
+      "far": 49.386343,
+      "fleurs": 5.091496
+    },
+    "counts": {
+      "close": [
+        5094,
+        40332,
+        960
+      ],
+      "far": [
+        13279,
+        26888,
+        640
+      ],
+      "fleurs": [
+        1483,
+        29127,
+        240
+      ]
+    }
+  }
+}

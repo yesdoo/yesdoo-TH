@@ -1,0 +1,32 @@
+{
+ "exp": "wide",
+ "sha256": "599882542d6f7e861fb03ee5dc970630a09172e60b856dcb032b99bdc4a3488b",
+ "adapter": "experiments/wide/head-200.safetensors",
+ "step": 200,
+ "strength": 1.0,
+ "score": {
+  "criterion": 17.8688005,
+  "cer": {
+   "close": 12.503719,
+   "far": 50.081821,
+   "fleurs": 5.335256
+  },
+  "counts": {
+   "close": [
+    5043,
+    40332,
+    960
+   ],
+   "far": [
+    13466,
+    26888,
+    640
+   ],
+   "fleurs": [
+    1554,
+    29127,
+    240
+   ]
+  }
+ }
+}

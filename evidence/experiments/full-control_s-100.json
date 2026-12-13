@@ -1,0 +1,32 @@
+{
+ "exp": "control_s",
+ "sha256": "cd640daaad8cb533a81854b21e12e5034e288723e8c291e11040988ac5a98369",
+ "adapter": "experiments/control_s/head-320.safetensors",
+ "step": 320,
+ "strength": 1.0,
+ "score": {
+  "criterion": 17.933675100000002,
+  "cer": {
+   "close": 12.719429,
+   "far": 50.747545,
+   "fleurs": 4.748172
+  },
+  "counts": {
+   "close": [
+    5130,
+    40332,
+    960
+   ],
+   "far": [
+    13645,
+    26888,
+    640
+   ],
+   "fleurs": [
+    1383,
+    29127,
+    240
+   ]
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "exp": "compact",
+ "seed": 926,
+ "steps": 1200,
+ "lr": 8e-05,
+ "beta": 0.0,
+ "anchor": 0.25,
+ "rank": 8,
+ "n": 5,
+ "read": 4,
+ "mini": 80,
+ "checkpoints": [
+  200,
+  600,
+  1200
+ ],
+ "subset": 6000
+}

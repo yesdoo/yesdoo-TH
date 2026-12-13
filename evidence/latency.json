@@ -1,0 +1,64 @@
+{
+  "seed": 261205198,
+  "code": "1c070bd392e9cd2366107fdb4f3d27e4cb54d5a4c3ec615346b17909c2af67d0",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "protocol": {
+    "beams": 5,
+    "repeat_ngram": 16,
+    "primary_lock": "171fc7a9e43af111920d85eb8486d99d28f410ad95897cefa21a58ee6c2e8f4e",
+    "code": "8729a6f79c0d6f13a91c37933c3631962ce972e21bed32bd71a4d1da9d718df4",
+    "route_lock": "70da9c030c277bfba7b9eee4bf03fa0096c0a40b878fdff305c124d4772bbf6c"
+  },
+  "domains": {
+    "fleurs": {
+      "n": 181,
+      "gate_changes": 0,
+      "count_changes": 9,
+      "edits_single": 1464,
+      "edits_batch": 1464
+    },
+    "isan": {
+      "n": 181,
+      "gate_changes": 0,
+      "count_changes": 5,
+      "edits_single": 839,
+      "edits_batch": 838
+    },
+    "tvspeech": {
+      "n": 181,
+      "gate_changes": 0,
+      "count_changes": 30,
+      "edits_single": 3051,
+      "edits_batch": 3002
+    },
+    "gs2": {
+      "n": 181,
+      "gate_changes": 0,
+      "count_changes": 13,
+      "edits_single": 1082,
+      "edits_batch": 1095
+    },
+    "close": {
+      "n": 181,
+      "gate_changes": 0,
+      "count_changes": 11,
+      "edits_single": 577,
+      "edits_batch": 569
+    },
+    "far": {
+      "n": 181,
+      "gate_changes": 1,
+      "count_changes": 29,
+      "edits_single": 1967,
+      "edits_batch": 1974
+    }
+  },
+  "rounds": 181,
+  "n": 1086,
+  "audio_seconds": 9653.566250000002,
+  "seconds": 835.3582289770566,
+  "median": 0.5019054800068261,
+  "p95": 2.3825087377408636,
+  "speed": 11.556199382654482,
+  "peak_mib": 1780.73095703125
+}

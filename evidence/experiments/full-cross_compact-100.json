@@ -1,0 +1,32 @@
+{
+ "exp": "cross_compact",
+ "sha256": "8a5de9d6811625950afdf3d7e0e475037b08e882e488c60aa7337fd96d72dd8a",
+ "adapter": "experiments/cross_compact/head-200.safetensors",
+ "step": 200,
+ "strength": 1.0,
+ "score": {
+  "criterion": 18.276592500000003,
+  "cer": {
+   "close": 12.734305,
+   "far": 51.219875,
+   "fleurs": 5.55155
+  },
+  "counts": {
+   "close": [
+    5136,
+    40332,
+    960
+   ],
+   "far": [
+    13772,
+    26888,
+    640
+   ],
+   "fleurs": [
+    1617,
+    29127,
+    240
+   ]
+  }
+ }
+}

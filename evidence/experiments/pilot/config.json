@@ -1,0 +1,17 @@
+{
+ "exp": "pilot",
+ "seed": 2612,
+ "steps": 120,
+ "lr": 0.00012,
+ "beta": 0.3,
+ "anchor": 0.2,
+ "rank": 16,
+ "n": 4,
+ "read": 0,
+ "mini": 80,
+ "checkpoints": [
+  60,
+  120
+ ],
+ "subset": 900
+}

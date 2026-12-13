@@ -1,0 +1,18 @@
+{
+ "exp": "cross_wide",
+ "seed": 2612,
+ "steps": 1200,
+ "lr": 3e-05,
+ "beta": 0.55,
+ "anchor": 0.3,
+ "rank": 32,
+ "n": 5,
+ "read": 2,
+ "mini": 80,
+ "checkpoints": [
+  200,
+  600,
+  1200
+ ],
+ "subset": 6000
+}

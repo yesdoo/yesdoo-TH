@@ -1,0 +1,40 @@
+{
+  "train": {
+    "matched_lotus_files": 17502,
+    "lotus_speakers": 68,
+    "total": 19702,
+    "channel_seconds": 72064.35,
+    "by_group": {
+      "close": 5834,
+      "far": 11668,
+      "fleurs": 2200
+    }
+  },
+  "validation": {
+    "matched_lotus_files": 1600,
+    "lotus_speakers": 12,
+    "total": 1840,
+    "channel_seconds": 8410.56,
+    "by_group": {
+      "close": 960,
+      "far": 640,
+      "fleurs": 240
+    }
+  },
+  "test": {
+    "matched_lotus_files": 27580,
+    "lotus_speakers": 13
+  },
+  "train_validation": {
+    "shared_lotus_speaker_labels": 0,
+    "shared_lotus_files": 0
+  },
+  "train_test": {
+    "shared_lotus_speaker_labels": 0,
+    "shared_lotus_files": 0
+  },
+  "validation_test": {
+    "shared_lotus_speaker_labels": 0,
+    "shared_lotus_files": 0
+  }
+}

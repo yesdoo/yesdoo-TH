@@ -1,0 +1,18 @@
+{
+ "exp": "cross",
+ "seed": 502,
+ "steps": 1200,
+ "lr": 6e-05,
+ "beta": 0.4,
+ "anchor": 0.45,
+ "rank": 16,
+ "n": 5,
+ "read": 2,
+ "mini": 80,
+ "checkpoints": [
+  200,
+  600,
+  1200
+ ],
+ "subset": 6000
+}

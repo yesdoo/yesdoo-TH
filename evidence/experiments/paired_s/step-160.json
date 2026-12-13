@@ -1,0 +1,31 @@
+{
+ "exp": "paired_s",
+ "step": 160,
+ "score": {
+  "criterion": 17.237961400000003,
+  "cer": {
+   "close": 12.315212,
+   "far": 48.712446,
+   "fleurs": 4.459554
+  },
+  "counts": {
+   "close": [
+    1033,
+    8388,
+    240
+   ],
+   "far": [
+    2724,
+    5592,
+    160
+   ],
+   "fleurs": [
+    446,
+    10001,
+    80
+   ]
+  }
+ },
+ "adapter": "experiments/paired_s/head-160.safetensors",
+ "sha256": "bfaf82a8f0ec0a091d9b9a0c459f678a4d03fee8925fd253eb5446e042f23cfd"
+}

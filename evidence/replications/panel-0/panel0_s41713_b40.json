@@ -1,0 +1,34 @@
+{
+  "exp": "panel0_s41713_b40",
+  "step": 1040,
+  "score": {
+    "criterion": 16.695112299999998,
+    "cer": {
+      "close": 12.351497,
+      "far": 46.789347,
+      "fleurs": 3.871648
+    },
+    "counts": {
+      "close": [
+        12424,
+        100587,
+        2298
+      ],
+      "far": [
+        31376,
+        67058,
+        1532
+      ],
+      "fleurs": [
+        257,
+        6638,
+        60
+      ]
+    }
+  },
+  "adapter": "experiments/panel0_s41713_b40/head-1040.safetensors",
+  "sha256": "4d2e6ca72eaa633b65ce6cb2b04e2c21b16b0b4569b5603b606b308f8f4d0fe9",
+  "seed": 41713,
+  "beta": 0.4,
+  "seconds": 478.96
+}

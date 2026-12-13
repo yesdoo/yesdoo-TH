@@ -1,0 +1,2 @@
+coverage {'fleurs': 1021, 'isan': 499, 'tvspeech': 570, 'gs2': 8823, 'close': 16548, 'far': 11032} empty {} clusters {'fleurs': 1021, 'isan': 499, 'tvspeech': 18, 'gs2': 32, 'close': 11, 'far': 11}
+MANIFEST_OK

@@ -1,0 +1,31 @@
+{
+ "exp": "cross_compact",
+ "step": 1200,
+ "score": {
+  "criterion": 17.399214,
+  "cer": {
+   "close": 12.470196,
+   "far": 48.891273,
+   "fleurs": 4.619538
+  },
+  "counts": {
+   "close": [
+    1046,
+    8388,
+    240
+   ],
+   "far": [
+    2734,
+    5592,
+    160
+   ],
+   "fleurs": [
+    462,
+    10001,
+    80
+   ]
+  }
+ },
+ "adapter": "experiments/cross_compact/head-1200.safetensors",
+ "sha256": "4e1503a413fbfb36d973daa21b873a23214cadb5669f8e14c065b567136be588"
+}

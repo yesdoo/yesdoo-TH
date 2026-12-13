@@ -1,0 +1,11 @@
+{
+  "meeting_keys_per_panel": 5200,
+  "read_per_panel": 60,
+  "training_read_pool": 2200,
+  "development_keys_per_panel": 766,
+  "panels": 3,
+  "excluded_meeting_count": 4,
+  "seed_start": 41700,
+  "rows": 21690,
+  "roster_hash": "b4dff6528925fa084aba5c40d2b8846eba80b0361cac2d7cbf5560b46bc58ef7"
+}

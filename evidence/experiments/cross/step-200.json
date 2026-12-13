@@ -1,0 +1,31 @@
+{
+ "exp": "cross",
+ "step": 200,
+ "score": {
+  "criterion": 17.364102900000002,
+  "cer": {
+   "close": 12.374821,
+   "far": 48.444206,
+   "fleurs": 4.959504
+  },
+  "counts": {
+   "close": [
+    1038,
+    8388,
+    240
+   ],
+   "far": [
+    2709,
+    5592,
+    160
+   ],
+   "fleurs": [
+    496,
+    10001,
+    80
+   ]
+  }
+ },
+ "adapter": "experiments/cross/head-200.safetensors",
+ "sha256": "86db10102939cfb77d8b88a9b339efbc1934094d8b9b1699f4d5b2b8e58c2143"
+}

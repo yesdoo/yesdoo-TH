@@ -1,0 +1,10 @@
+{
+  "primary_lock": "171fc7a9e43af111920d85eb8486d99d28f410ad95897cefa21a58ee6c2e8f4e",
+  "code": "6721d7b18c6e161b6b2507cc28c13d1af18051bdf4014a0975ec6476e7746800",
+  "threshold": 0.9,
+  "penalty": 0.01,
+  "digest": "0e8f72fbe792b1ca3f8ca0d821e68b9c250555249e1ed790b53a27d4e2bb04b9",
+  "train": 19702,
+  "far": 11668,
+  "selection": "adapter if p >= .90, backbone otherwise"
+}

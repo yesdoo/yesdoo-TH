@@ -1,0 +1,17 @@
+{
+ "exp": "paired_s",
+ "seed": 1429,
+ "steps": 320,
+ "lr": 8e-05,
+ "beta": 0.4,
+ "anchor": 0.3,
+ "rank": 16,
+ "n": 5,
+ "read": 0,
+ "mini": 80,
+ "checkpoints": [
+  160,
+  320
+ ],
+ "subset": 1600
+}

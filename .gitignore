@@ -1,0 +1,15 @@
+inputs/
+encoded/
+roster.json
+fit.json
+__pycache__/
+*.wav
+*.parquet
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+*.mp3
+*.m4a
+*.flac
+*.webm
+.env

@@ -1,0 +1,32 @@
+{
+ "exp": "pilot",
+ "sha256": "324e577c28f0716f615b001bdb64cb36e8f2d3b7a7559b737cf73b4236a79b88",
+ "adapter": "experiments/pilot/head-60.safetensors",
+ "step": 60,
+ "strength": 1.0,
+ "score": {
+  "criterion": 17.8312369,
+  "cer": {
+   "close": 12.654964,
+   "far": 50.401666,
+   "fleurs": 4.744739
+  },
+  "counts": {
+   "close": [
+    5104,
+    40332,
+    960
+   ],
+   "far": [
+    13552,
+    26888,
+    640
+   ],
+   "fleurs": [
+    1382,
+    29127,
+    240
+   ]
+  }
+ }
+}

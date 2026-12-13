@@ -1,0 +1,77 @@
+{
+ "candidate": {
+  "exp": "compact",
+  "sha256": "0d294084bf9ed614d2927976061c92adb4d367d73c155aad21f34dfa69ecf63f",
+  "adapter": "experiments/compact/head-1200.safetensors",
+  "step": 1200,
+  "strength": 1.0,
+  "score": {
+   "criterion": 17.7198024,
+   "cer": {
+    "close": 12.63017,
+    "far": 49.386343,
+    "fleurs": 5.091496
+   },
+   "counts": {
+    "close": [
+     5094,
+     40332,
+     960
+    ],
+    "far": [
+     13279,
+     26888,
+     640
+    ],
+    "fleurs": [
+     1483,
+     29127,
+     240
+    ]
+   }
+  }
+ },
+ "base": {
+  "criterion": 17.649781400000002,
+  "cer": {
+   "close": 12.449172,
+   "far": 50.003719,
+   "fleurs": 4.748172
+  },
+  "counts": {
+   "close": [
+    5021,
+    40332,
+    960
+   ],
+   "far": [
+    13445,
+    26888,
+    640
+   ],
+   "fleurs": [
+    1383,
+    29127,
+    240
+   ]
+  }
+ },
+ "candidates": 15,
+ "rule": "minimum full validation score, weights close 0.5, far 0.2, fleurs 0.3",
+ "source_hashes": {
+  "adapter.py": "f7dc4fa8feecb5f2cf05849928e15ea03b98f4eff6983f92658e866535b7cb2c",
+  "split_audit.py": "86590c062fb08e06b6076baaf7e0eb066b95fe8131dabff96729d745b8242a19",
+  "finalists.py": "5e0632ae3c388cc4a11aa281c4228ef432931deac3836900fedd2b5aa6694106",
+  "whisper_core.py": "8407efe3c105d84d942a763d6321a192e3a873e781d289a6cfb3054d24322650",
+  "search.py": "812547b862ed6a227c85321290346d7ddccaf62511d3b0b87bdcbe71f3ad4e92",
+  "evaluate.py": "638cdbb679e78f7730d9fb6e52f4a7e14e1c910a1f4bf939fdc93d0b7a1a4363",
+  "index_fit.py": "6fca6616eb48a2898bf7dc63c6d237486e60894590779f07e145207e6641086a",
+  "statistics_asr.py": "863f61e2fb72d611e2c678550ecc3b9d26572065aac6773041dbc5e75f1b992e",
+  "decoding.py": "e0ca5ec394d3130f47cb16b327874cbe2fba02f9cbc7aeea7ae97847ae0de0d5",
+  "isolate.py": "2630ac1cdfc37887c0c295fd8559c8c92f043a1984af7fe8dd16aa65370e62a9",
+  "score_util.py": "d889700695f9ad6d1dbe2fab310670c7d4189c593e84ad3f2132b816cab10380",
+  "references.py": "8a33bc84e7c12e7f05fbc25c6a41d5fadb3491cd7781e0100930f8cdb61f9c35",
+  "optimize.py": "b13bddfc4e67c7169645c244f617c1d80c12d4437511a584d7670a6ba5cc4202",
+  "cache.py": "dcfdeefa3d33f815d38958098fc57ebeb76cab312857f17752b497dd0365952e"
+ }
+}

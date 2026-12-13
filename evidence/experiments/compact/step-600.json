@@ -1,0 +1,31 @@
+{
+ "exp": "compact",
+ "step": 600,
+ "score": {
+  "criterion": 17.3819848,
+  "cer": {
+   "close": 12.482117,
+   "far": 48.730329,
+   "fleurs": 4.649535
+  },
+  "counts": {
+   "close": [
+    1047,
+    8388,
+    240
+   ],
+   "far": [
+    2725,
+    5592,
+    160
+   ],
+   "fleurs": [
+    465,
+    10001,
+    80
+   ]
+  }
+ },
+ "adapter": "experiments/compact/head-600.safetensors",
+ "sha256": "08ab2106ec77acbe7340b628c70239cd61ddda65d4fba211dcd6c8fa19e0c469"
+}

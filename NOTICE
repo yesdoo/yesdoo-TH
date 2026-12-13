@@ -1,0 +1,63 @@
+OpenThai2.1 ASR Offline
+Copyright 2026 iApp Technology Co., Ltd.
+
+Released under the OpenThai Community License, version 1.1 (see LICENSE).
+Enterprise License enquiries: sale@iapp.co.th
+
+This model was developed from openai/whisper-large-v3-turbo (https://huggingface.co/openai/whisper-large-v3-turbo),
+through a public Thai fine-tune of it released under the MIT License, which names no copyright holder. The MIT terms
+below continue to apply to the parts of these weights that come from those models, and nothing in the OpenThai
+Community License limits the rights the MIT License gives.
+
+--------------------------------------------------------------------------------
+openai/whisper-large-v3-turbo
+
+MIT License
+
+Copyright (c) 2022 OpenAI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+The public Thai fine-tune of whisper-large-v3-turbo used as the starting point
+
+Released under the MIT License, whose terms are the same as above.
+
+--------------------------------------------------------------------------------
+Other software
+
+Hugging Face Transformers (https://github.com/huggingface/transformers), Apache License 2.0: used to train and run
+the model; not redistributed here.
+
+--------------------------------------------------------------------------------
+Public datasets used in training
+
+LOTUSDIS, NECTEC (https://github.com/CAI-NECTEC/LOTUSDIS): CC BY-SA 4.0
+GigaSpeech 2, SpeechColab (https://github.com/SpeechColab/GigaSpeech2): as published by SpeechColab
+Thai Dialect Corpus and Porjai, Chulalongkorn University SLSCU and CMKL (https://github.com/SLSCU/thai-dialect-corpus): CC BY-SA 4.0
+THAI-SER, VISTEC and depa (https://github.com/vistec-AI/dataset-releases): CC BY-SA 4.0
+Thai Elderly Speech, Data Wow and VISAI (https://github.com/VISAI-DATAWOW/Thai-Elderly-Speech-dataset): CC BY-SA 4.0
+Gowajee, Chulalongkorn University (https://github.com/ekapolc/gowajee_corpus): MIT
+Common Voice (Thai), Mozilla (https://commonvoice.mozilla.org): CC0
+Typhoon Isan dataset, Typhoon (https://huggingface.co/datasets/typhoon-ai/thai-dialect-isan-dataset): CC BY 4.0
+FLEURS, Google (https://huggingface.co/datasets/google/fleurs): CC BY 4.0
+YODAS, ESPnet (https://huggingface.co/datasets/espnet/yodas): CC BY 3.0
+LibriSpeech, OpenSLR 12 (https://www.openslr.org/12): CC BY 4.0
+
+No training audio and no training transcripts are redistributed here.

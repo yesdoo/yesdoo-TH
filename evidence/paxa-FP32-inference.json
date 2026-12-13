@@ -1,0 +1,18 @@
+{
+  "revision": "8663a4bceb31ca0c7993a786dd1ea7fbb418c220",
+  "format": "FP32",
+  "arithmetic": "cpu float32",
+  "checkpoint": "a972f734bbb1177f7cd87cc9d72352d0f4b62bf7a6112edb23f46e0057d62786",
+  "inference": "44ee9b118e41c2df7b8118d5500d24af3b0a4688d5e7ce9a36e8896915be6c5f",
+  "scorer": "d889700695f9ad6d1dbe2fab310670c7d4189c593e84ad3f2132b816cab10380",
+  "counts": {
+    "fleurs": 1021,
+    "isan": 499,
+    "tvspeech": 570,
+    "gs2": 8823,
+    "close": 16548,
+    "far": 11032
+  },
+  "long_segments": 10,
+  "reference_script": "36e32c4b7e34dec8723ebdc514ee6386418ca41ac698882938704a06fb13fe7f"
+}

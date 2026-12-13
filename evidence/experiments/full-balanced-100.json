@@ -1,0 +1,32 @@
+{
+ "exp": "balanced",
+ "sha256": "cb5e794fca462006dfad210506925163f0c4e2f336f677aca304ec03a8de5acb",
+ "adapter": "experiments/balanced/head-1200.safetensors",
+ "step": 1200,
+ "strength": 1.0,
+ "score": {
+  "criterion": 17.946687700000002,
+  "cer": {
+   "close": 12.709511,
+   "far": 50.353317,
+   "fleurs": 5.070896
+  },
+  "counts": {
+   "close": [
+    5126,
+    40332,
+    960
+   ],
+   "far": [
+    13539,
+    26888,
+    640
+   ],
+   "fleurs": [
+    1477,
+    29127,
+    240
+   ]
+  }
+ }
+}

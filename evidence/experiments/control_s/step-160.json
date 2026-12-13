@@ -1,0 +1,31 @@
+{
+ "exp": "control_s",
+ "step": 160,
+ "score": {
+  "criterion": 17.3918296,
+  "cer": {
+   "close": 12.43443,
+   "far": 49.123748,
+   "fleurs": 4.49955
+  },
+  "counts": {
+   "close": [
+    1043,
+    8388,
+    240
+   ],
+   "far": [
+    2747,
+    5592,
+    160
+   ],
+   "fleurs": [
+    450,
+    10001,
+    80
+   ]
+  }
+ },
+ "adapter": "experiments/control_s/head-160.safetensors",
+ "sha256": "cc218cbbf2835cc8fc666a1e0b79187b66ab4e476cfeff528fbf13b504e10383"
+}

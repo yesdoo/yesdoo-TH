@@ -1,0 +1,31 @@
+{
+ "exp": "cross_wide",
+ "step": 600,
+ "score": {
+  "criterion": 17.523393100000003,
+  "cer": {
+   "close": 12.744397,
+   "far": 48.676681,
+   "fleurs": 4.719528
+  },
+  "counts": {
+   "close": [
+    1069,
+    8388,
+    240
+   ],
+   "far": [
+    2722,
+    5592,
+    160
+   ],
+   "fleurs": [
+    472,
+    10001,
+    80
+   ]
+  }
+ },
+ "adapter": "experiments/cross_wide/head-600.safetensors",
+ "sha256": "13dbf162c916811afb82655ab1589af6cb55edbbffaaa2a9c1f832d82383e230"
+}
